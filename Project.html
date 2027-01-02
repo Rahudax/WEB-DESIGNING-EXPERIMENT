@@ -1,0 +1,413 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Amazon Fashion Store</title>
+
+    <style>
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+        }
+
+        /* Main Header */
+
+        .header {
+            background-color: #131921;
+            color: white;
+            padding: 15px 25px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo {
+            font-size: 30px;
+            font-weight: bold;
+            color: #ff9900;
+        }
+
+        .search {
+            width: 40%;
+            padding: 13px;
+            border: none;
+            border-radius: 5px;
+            font-size: 15px;
+        }
+
+        .header p {
+            font-size: 14px;
+        }
+
+        /* Navigation */
+
+        .navbar {
+            background-color: #232f3e;
+            padding: 15px;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            margin-right: 25px;
+            font-size: 14px;
+        }
+
+        /* Main Layout */
+
+        .main {
+            display: flex;
+            padding: 20px;
+            gap: 20px;
+        }
+
+        /* Sidebar */
+
+        .sidebar {
+            width: 220px;
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            height: fit-content;
+        }
+
+        .sidebar h2 {
+            font-size: 20px;
+            border-bottom: 2px solid #ff9900;
+            padding-bottom: 10px;
+        }
+
+        .sidebar h3 {
+            font-size: 16px;
+            margin-top: 25px;
+        }
+
+        .sidebar a {
+            display: block;
+            color: #333;
+            text-decoration: none;
+            padding: 9px 5px;
+            font-size: 14px;
+        }
+
+        .sidebar a:hover {
+            color: #ff9900;
+        }
+
+        .sidebar input {
+            margin-right: 8px;
+        }
+
+        /* Right Content */
+
+        .content {
+            flex: 1;
+        }
+
+        /* Banner */
+
+        .banner {
+            background: linear-gradient(120deg, #172b4d, #314b70);
+            color: white;
+            padding: 55px 35px;
+            border-radius: 10px;
+            margin-bottom: 25px;
+        }
+
+        .banner h1 {
+            font-size: 38px;
+            margin-bottom: 10px;
+        }
+
+        .banner p {
+            font-size: 17px;
+        }
+
+        .banner button {
+            background-color: #ff9900;
+            border: none;
+            padding: 12px 25px;
+            font-size: 15px;
+            border-radius: 5px;
+            margin-top: 15px;
+            cursor: pointer;
+        }
+
+        /* Product Heading */
+
+        .heading {
+            font-size: 24px;
+            margin-bottom: 15px;
+            color: #222;
+        }
+
+        /* Product Container */
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 18px;
+        }
+
+        .box {
+            background-color: white;
+            width: 190px;
+            padding: 15px;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        .box img {
+            width: 100%;
+            height: 170px;
+            object-fit: cover;
+            border-radius: 5px;
+        }
+
+        .box h3 {
+            font-size: 16px;
+        }
+
+        .price {
+            color: #b12704;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        .box button {
+            background-color: #ffd814;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 20px;
+            cursor: pointer;
+        }
+
+        /* Footer */
+
+        .footer {
+            background-color: #131921;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin-top: 30px;
+        }
+
+        /* Hover Effect */
+
+        .box:hover {
+            transform: translateY(-5px);
+            box-shadow: 0px 4px 12px #cccccc;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- Header -->
+
+    <div class="header">
+
+        <div class="logo">amazon</div>
+
+        <input type="text" class="search"
+        placeholder="Search for products, brands and more">
+
+        <p>Hello, Sign in<br>Account & Lists</p>
+
+        <p>Returns & Orders</p>
+
+        <p>Cart 🛒</p>
+
+    </div>
+
+
+    <!-- Navigation Bar -->
+
+    <div class="navbar">
+
+        <a href="#">☰ All</a>
+        <a href="#">Today's Deals</a>
+        <a href="#">Fashion</a>
+        <a href="#">Electronics</a>
+        <a href="#">Home & Kitchen</a>
+        <a href="#">Best Sellers</a>
+
+    </div>
+
+
+    <!-- Main Section -->
+
+    <div class="main">
+
+        <!-- Sidebar -->
+
+        <div class="sidebar">
+
+            <h2>Categories</h2>
+
+            <h3>Shop By Category</h3>
+
+            <a href="#">Men's Fashion</a>
+            <a href="#">Women's Fashion</a>
+            <a href="#">Kids' Fashion</a>
+            <a href="#">Senior Citizens</a>
+            <a href="#">Footwear</a>
+            <a href="#">Accessories</a>
+
+            <hr>
+
+            <h3>Price Range</h3>
+
+            <a href="#"><input type="checkbox">Under ₹500</a>
+            <a href="#"><input type="checkbox">₹500 - ₹1000</a>
+            <a href="#"><input type="checkbox">₹1000 - ₹2000</a>
+            <a href="#"><input type="checkbox">Above ₹2000</a>
+
+            <hr>
+
+            <h3>Customer Rating</h3>
+
+            <a href="#"><input type="checkbox">★★★★★</a>
+            <a href="#"><input type="checkbox">★★★★ & Above</a>
+            <a href="#"><input type="checkbox">★★★ & Above</a>
+
+            <hr>
+
+            <h3>Discount</h3>
+
+            <a href="#"><input type="checkbox">10% Off</a>
+            <a href="#"><input type="checkbox">30% Off</a>
+            <a href="#"><input type="checkbox">50% Off</a>
+
+        </div>
+
+
+        <!-- Main Content -->
+
+        <div class="content">
+
+            <!-- Banner -->
+
+            <div class="banner">
+
+                <h1>Upgrade Your Style!</h1>
+
+                <p>Discover the latest fashion trends for everyone.</p>
+
+                <p>New Collection | Best Deals | Premium Quality</p>
+
+                <button>Explore Now</button>
+
+            </div>
+
+
+            <!-- Products -->
+
+            <h2 class="heading">Trending Products</h2>
+
+            <div class="container">
+
+                <div class="box">
+
+                    <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=400">
+
+                    <h3>Men's Fashion</h3>
+
+                    <p class="price">₹999</p>
+
+                    <button>View Product</button>
+
+                </div>
+
+
+                <div class="box">
+
+                    <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=400">
+
+                    <h3>Women's Fashion</h3>
+
+                    <p class="price">₹1499</p>
+
+                    <button>View Product</button>
+
+                </div>
+
+
+                <div class="box">
+
+                    <img src="https://images.unsplash.com/photo-1503919005314-30d93d07d823?w=400">
+
+                    <h3>Kids Collection</h3>
+
+                    <p class="price">₹599</p>
+
+                    <button>View Product</button>
+
+                </div>
+
+
+                <div class="box">
+
+                    <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400">
+
+                    <h3>Sports Shoes</h3>
+
+                    <p class="price">₹1299</p>
+
+                    <button>View Product</button>
+
+                </div>
+
+
+                <div class="box">
+
+                    <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400">
+
+                    <h3>Wrist Watch</h3>
+
+                    <p class="price">₹1999</p>
+
+                    <button>View Product</button>
+
+                </div>
+
+
+                <div class="box">
+
+                    <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30f?w=400">
+
+                    <h3>Headphones</h3>
+
+                    <p class="price">₹899</p>
+
+                    <button>View Product</button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- Footer -->
+
+    <div class="footer">
+
+        <h2>Amazon Fashion Store</h2>
+
+        <p>About Us | Contact Us | Privacy Policy</p>
+
+        <p>© 2026 Amazon Mini Project</p>
+
+        <p>Created using HTML and CSS</p>
+
+    </div>
+
+</body>
+</html>
